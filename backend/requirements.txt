@@ -1,0 +1,6 @@
+fastapi>=0.103.0
+uvicorn>=0.23.2
+pydantic>=2.4.2
+groq>=0.5.0
+python-dotenv>=1.0.0
+requests>=2.31.0
