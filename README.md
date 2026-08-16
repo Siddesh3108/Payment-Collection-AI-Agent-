@@ -136,12 +136,6 @@ POST /api/chat
 5. **State 4**: Process payment
 6. **State 5**: Session complete
 
-## Security Notes
-
-- **NEVER** commit `.env` or API keys to version control
-- The `.gitignore` excludes `.env` files
-- Use `.env.example` as a template for configuration
-- Rotate API keys periodically
 
 ## License
 
